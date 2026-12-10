@@ -1,5 +1,14 @@
 # Björk
 
+[![WordPress.org version](https://img.shields.io/wordpress/theme/v/bjork?label=WordPress.org)](https://wordpress.org/themes/bjork/)
+[![Active installs](https://img.shields.io/wordpress/theme/installs/bjork)](https://wordpress.org/themes/bjork/)
+[![Rating](https://img.shields.io/wordpress/theme/rating/bjork)](https://wordpress.org/support/theme/bjork/reviews/)
+[![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](https://www.gnu.org/licenses/gpl-2.0.html)
+[![WordPress 6.2+](https://img.shields.io/badge/WordPress-6.2%2B-3858e9?logo=wordpress&logoColor=white)](https://wordpress.org/download/)
+[![PHP 5.6+](https://img.shields.io/badge/PHP-5.6%2B-777bb4?logo=php&logoColor=white)](https://www.php.net/)
+[![Demo](https://img.shields.io/badge/demo-bjork.andersnoren.se-1f1f1f)](https://bjork.andersnoren.se)
+[![Try it in Playground](https://img.shields.io/badge/try%20it%20in-Playground-3858e9?logo=wordpress&logoColor=white)](https://playground.wordpress.net/?theme=bjork)
+
 Björk is a minimal theme for blogs and personal websites. It features a sticky sidebar menu on desktop for quick and easy navigation, and the clean design puts your content front and center. Björk comes with seven different theme styles to choose from, and over 15 different block patterns that you can use to quickly build unique page layouts.
 
 ![Björk](https://github.com/andersnoren/bjork/blob/main/screenshot.png)
@@ -7,7 +16,7 @@ Björk is a minimal theme for blogs and personal websites. It features a sticky 
 You can download the latest stable release of Björk [from WordPress.org](https://wordpress.org/themes/bjork/).
 
 ## Installing Björk
-1. Download the latest stable version of Björk through the link above, unzip it and upload the theme folder to `wp-content/themes/` in your WordPress installation. You can also install it through Themes → Add New in your WordPress installation.
+1. In your WordPress installation, go to Appearance → Themes → Add Theme and search for “Björk”. You can also download it from [WordPress.org](https://wordpress.org/themes/bjork/), unzip it and upload the theme folder to `wp-content/themes/`.
 2. Activate the theme.
 
 ## Contributing
@@ -19,7 +28,7 @@ Keep in mind that I maintain my themes in my spare time. Even though I deeply ap
 Do you want to support the continued development of Björk? You can send me a PayPal donation [here](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=anders%40andersnoren%2ese&lc=US&item_name=Free%20WordPress%20Themes%20from%20Anders%20Noren&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted).
 
 ## Requirements
-- WordPress 6.0+
+- WordPress 6.2+
 - PHP 5.6+
 - License: [GPLv2](https://www.gnu.org/licenses/gpl-2.0.html) or later
 
