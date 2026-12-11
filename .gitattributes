@@ -1,0 +1,4 @@
+# Left out of the release zip (git archive).
+.gitattributes export-ignore
+.gitignore export-ignore
+README.md export-ignore
