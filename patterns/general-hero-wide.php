@@ -8,9 +8,9 @@
 ?>
 <!-- wp:group {"align":"wide","style":{"spacing":{"padding":{"bottom":"5vh","top":"0vh"}}},"textColor":"foreground"} -->
 <div class="wp-block-group alignwide has-foreground-color has-text-color" style="padding-top:0vh;padding-bottom:5vh">
-	<!-- wp:heading {"level":1,"style":{"spacing":{"margin":{"top":"0px"}}},"textColor":"secondary","fontSize":"extra-large"} -->
-	<h1 class="wp-block-heading has-secondary-color has-text-color has-extra-large-font-size" style="margin-top:0px"><?php echo esc_html_x( 'Hi there!', 'Hero greeting', 'bjork' ); ?></h1>
-	<!-- /wp:heading -->
+	<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0px"}},"typography":{"fontWeight":"600","lineHeight":"var(--wp--custom--typography--line-height--headings--large)","letterSpacing":"var(--wp--custom--typography--letter-spacing--gigantic)"}},"textColor":"secondary","fontSize":"extra-large"} -->
+	<p class="has-secondary-color has-text-color has-extra-large-font-size" style="margin-top:0px;font-weight:600;letter-spacing:var(--wp--custom--typography--letter-spacing--gigantic);line-height:var(--wp--custom--typography--line-height--headings--large)"><?php echo esc_html_x( 'Hi there!', 'Hero greeting', 'bjork' ); ?></p>
+	<!-- /wp:paragraph -->
 
 	<!-- wp:heading {"level":1} -->
 	<h1 class="wp-block-heading"><?php echo esc_html_x( 'I’m Björk, and I’m a writer and podcaster. This is my little corner on the web.', 'Hero introduction', 'bjork' ); ?></h1>
