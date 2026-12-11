@@ -77,7 +77,10 @@ Version 1.1.0 (2026-12-11)
 - The mobile menu now uses the new navigation overlay, with the same page menu and social icons as the desktop sidebar. Both come from shared Menu and Social Icons template parts, so a change to one shows up in both.
 - Child pages are now always shown in the sidebar menu.
 - Added a main landmark to single posts, pages and the No Title template, so the skip link works there.
-- Made the text in templates and patterns translatable.
+- Made the text in templates and patterns translatable. The front page content now comes from a hidden pattern, so its text can be translated too.
+- The site title is now only an H1 on a front page that lists the latest posts, and a paragraph everywhere else, so each page has one H1. A heading level chosen in the block settings is kept.
+- The hero on the front page and in the wide hero patterns now has one H1 instead of two, with no visual change.
+- Removed a repeated ID from the featured items pattern.
 - The copyright year in the footer now updates automatically, through a block binding.
 - Updated the block patterns to current block markup, with new testimonials, real copy instead of placeholder text, X instead of Twitter, and descriptions.
 - Fixed the full height hero pattern being hidden by the wide version, which used the same slug.
