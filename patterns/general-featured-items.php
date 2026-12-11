@@ -1,7 +1,8 @@
 <?php
 /**
- * Title: Featured items with an image, heading, paragraph and button.
+ * Title: Featured items
  * Slug: bjork/general-featured-items
+ * Description: Three boxes side by side, each with an illustration, a heading, a line of text and a button.
  * Categories: bjork-general
  */
 ?>

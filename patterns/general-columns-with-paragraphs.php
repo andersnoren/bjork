@@ -1,7 +1,8 @@
 <?php
 /**
- * Title: Columns with paragraphs of text.
+ * Title: Two columns of text
  * Slug: bjork/general-columns-with-paragraphs
+ * Description: Two paragraphs side by side, at the wide width.
  * Categories: bjork-general
  */
 ?>
@@ -10,9 +11,7 @@
 	<!-- wp:column -->
 	<div class="wp-block-column">
 		<!-- wp:paragraph -->
-		<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et
-			dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex
-			ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum.</p>
+		<p><?php echo esc_html_x( 'I started writing here to keep track of what I read, what I listen to and what I make. Over time, it turned into a place for longer thoughts, and for the stories that don’t fit anywhere else.', 'Sample text in a pattern', 'bjork' ); ?></p>
 		<!-- /wp:paragraph -->
 	</div>
 	<!-- /wp:column -->
@@ -20,9 +19,7 @@
 	<!-- wp:column {"style":{"spacing":{"blockGap":"1em"}}} -->
 	<div class="wp-block-column">
 		<!-- wp:paragraph -->
-		<p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem
-			aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.
-		</p>
+		<p><?php echo esc_html_x( 'Every week, I talk with someone about the work they do and why they do it. You’ll find the episodes, show notes and the occasional essay on the blog.', 'Sample text in a pattern', 'bjork' ); ?></p>
 		<!-- /wp:paragraph -->
 	</div>
 	<!-- /wp:column -->
