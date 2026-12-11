@@ -1,0 +1,46 @@
+{
+	"title": "Night",
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 2,
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "foreground",
+					"color": "#E9EDF0",
+					"name": "Foreground"
+				},
+				{
+					"slug": "background",
+					"color": "#12161A",
+					"name": "Background"
+				},
+				{
+					"slug": "primary",
+					"color": "#8DB8FF",
+					"name": "Primary"
+				},
+				{
+					"slug": "secondary",
+					"color": "#A7B0B8",
+					"name": "Secondary"
+				},
+				{
+					"slug": "tertiary",
+					"color": "#66717C",
+					"name": "Tertiary"
+				},
+				{
+					"slug": "quaternary",
+					"color": "#1C2228",
+					"name": "Quaternary"
+				}
+			]
+		},
+		"custom": {
+			"color": {
+				"pagination-arrow": "var(--wp--preset--color--background)"
+			}
+		}
+	}
+}

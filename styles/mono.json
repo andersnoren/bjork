@@ -1,0 +1,168 @@
+{
+	"title": "Mono",
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 2,
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "foreground",
+					"color": "#161616",
+					"name": "Foreground"
+				},
+				{
+					"slug": "background",
+					"color": "#F5F5F0",
+					"name": "Background"
+				},
+				{
+					"slug": "primary",
+					"color": "#B83A0B",
+					"name": "Primary"
+				},
+				{
+					"slug": "secondary",
+					"color": "#575757",
+					"name": "Secondary"
+				},
+				{
+					"slug": "tertiary",
+					"color": "#8C8C85",
+					"name": "Tertiary"
+				},
+				{
+					"slug": "quaternary",
+					"color": "#E9E9E2",
+					"name": "Quaternary"
+				}
+			]
+		},
+		"custom": {
+			"typography": {
+				"letter-spacing": {
+					"heading": "0",
+					"gigantic": "-0.01em"
+				}
+			}
+		},
+		"typography": {
+			"fontFamilies": [
+				{
+					"fontFamily": "\"Albert Sans\", ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+					"slug": "default",
+					"name": "Albert Sans",
+					"fontFace": [
+						{
+							"fontFamily": "Albert Sans",
+							"fontWeight": "100 900",
+							"fontStyle": "normal",
+							"fontStretch": "normal",
+							"src": [
+								"file:./assets/fonts/AlbertSans-VariableFont_wght.woff2"
+							]
+						},
+						{
+							"fontFamily": "Albert Sans",
+							"fontWeight": "100 900",
+							"fontStyle": "italic",
+							"fontStretch": "normal",
+							"src": [
+								"file:./assets/fonts/AlbertSans-Italic-VariableFont_wght.woff2"
+							]
+						}
+					]
+				},
+				{
+					"fontFamily": "ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif",
+					"slug": "system-sans-serif",
+					"name": "System Sans Serif"
+				},
+				{
+					"fontFamily": "ui-serif, Georgia, serif",
+					"slug": "system-serif",
+					"name": "System Serif"
+				},
+				{
+					"fontFamily": "ui-monospace, Menlo, Consolas, Monaco, \"Liberation Mono\", \"Lucida Console\", monospace",
+					"slug": "system-monospace",
+					"name": "System Monospace"
+				},
+				{
+					"fontFamily": "\"Geist Mono\", ui-monospace, Menlo, Consolas, monospace",
+					"slug": "geist-mono",
+					"name": "Geist Mono",
+					"fontFace": [
+						{
+							"fontFamily": "Geist Mono",
+							"fontWeight": "100 900",
+							"fontStyle": "normal",
+							"fontStretch": "normal",
+							"src": [
+								"file:./assets/fonts/GeistMono-VariableFont.woff2"
+							]
+						}
+					]
+				}
+			]
+		}
+	},
+	"styles": {
+		"elements": {
+			"h1": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--geist-mono)",
+					"fontWeight": "500"
+				}
+			},
+			"h2": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--geist-mono)",
+					"fontWeight": "500"
+				}
+			},
+			"h3": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--geist-mono)",
+					"fontWeight": "500"
+				}
+			},
+			"h4": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--geist-mono)",
+					"fontWeight": "500"
+				}
+			},
+			"h5": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--geist-mono)",
+					"fontWeight": "500"
+				}
+			},
+			"h6": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--geist-mono)",
+					"fontWeight": "500"
+				}
+			},
+			"button": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--geist-mono)",
+					"fontWeight": "500"
+				}
+			}
+		},
+		"blocks": {
+			"core/site-title": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--geist-mono)",
+					"fontWeight": "500"
+				}
+			},
+			"core/post-date": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--geist-mono)"
+				}
+			}
+		}
+	}
+}

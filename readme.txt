@@ -13,7 +13,7 @@ A minimal block theme for blogs and personal websites.
 
 == Description ==
 
-Björk is a minimal theme for blogs and personal websites. It features a sticky sidebar menu on desktop for quick and easy navigation, and the clean design puts your content front and center. Björk comes with seven different theme styles to choose from, and over 15 different block patterns that you can use to quickly build unique page layouts. Demo: https://bjork.andersnoren.se
+Björk is a minimal theme for blogs and personal websites. It features a sticky sidebar menu on desktop for quick and easy navigation, and the clean design puts your content front and center. Björk comes with 13 different theme styles to choose from, and over 15 different block patterns that you can use to quickly build unique page layouts. Demo: https://bjork.andersnoren.se
 
 
 == Installation ==
@@ -39,6 +39,18 @@ Björk bundles the following third-party resources:
 Albert Sans font
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
 Source: https://fonts.google.com/specimen/Albert+Sans/
+
+Geist Mono font
+License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
+Source: https://fonts.google.com/specimen/Geist+Mono
+
+Literata font (instanced at the 12pt optical size)
+License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
+Source: https://fonts.google.com/specimen/Literata
+
+Newsreader font (instanced at the 18pt optical size)
+License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
+Source: https://fonts.google.com/specimen/Newsreader
 
 All illustrations in the theme files and screenshot.png by Anders Norén
 License: Creative Commons Zero, https://creativecommons.org/publicdomain/zero/1.0/

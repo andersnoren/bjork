@@ -1,0 +1,41 @@
+{
+	"title": "Lilac",
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 2,
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "foreground",
+					"color": "#211C33",
+					"name": "Foreground"
+				},
+				{
+					"slug": "background",
+					"color": "#EEEAF7",
+					"name": "Background"
+				},
+				{
+					"slug": "primary",
+					"color": "#5338C7",
+					"name": "Primary"
+				},
+				{
+					"slug": "secondary",
+					"color": "#534B6B",
+					"name": "Secondary"
+				},
+				{
+					"slug": "tertiary",
+					"color": "#857B9F",
+					"name": "Tertiary"
+				},
+				{
+					"slug": "quaternary",
+					"color": "#E2DCF1",
+					"name": "Quaternary"
+				}
+			]
+		}
+	}
+}
