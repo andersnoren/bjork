@@ -1,0 +1,41 @@
+{
+	"title": "Paper",
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 2,
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "foreground",
+					"color": "#1F1B16",
+					"name": "Foreground"
+				},
+				{
+					"slug": "background",
+					"color": "#F7F2E8",
+					"name": "Background"
+				},
+				{
+					"slug": "primary",
+					"color": "#2E5E3E",
+					"name": "Primary"
+				},
+				{
+					"slug": "secondary",
+					"color": "#5D564B",
+					"name": "Secondary"
+				},
+				{
+					"slug": "tertiary",
+					"color": "#8A8173",
+					"name": "Tertiary"
+				},
+				{
+					"slug": "quaternary",
+					"color": "#EDE6D8",
+					"name": "Quaternary"
+				}
+			]
+		}
+	}
+}

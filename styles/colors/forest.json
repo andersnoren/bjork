@@ -1,0 +1,46 @@
+{
+	"title": "Forest",
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 2,
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "foreground",
+					"color": "#EEF3EC",
+					"name": "Foreground"
+				},
+				{
+					"slug": "background",
+					"color": "#1D3326",
+					"name": "Background"
+				},
+				{
+					"slug": "primary",
+					"color": "#F2C14E",
+					"name": "Primary"
+				},
+				{
+					"slug": "secondary",
+					"color": "#B5C4B9",
+					"name": "Secondary"
+				},
+				{
+					"slug": "tertiary",
+					"color": "#6E8A77",
+					"name": "Tertiary"
+				},
+				{
+					"slug": "quaternary",
+					"color": "#274433",
+					"name": "Quaternary"
+				}
+			]
+		},
+		"custom": {
+			"color": {
+				"pagination-arrow": "var(--wp--preset--color--background)"
+			}
+		}
+	}
+}

@@ -1,0 +1,51 @@
+{
+	"title": "Dolores",
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 2,
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "foreground",
+					"color": "#050102",
+					"name": "Foreground"
+				},
+				{
+					"slug": "background",
+					"color": "#EA91A3",
+					"name": "Background"
+				},
+				{
+					"slug": "primary",
+					"color": "#050102",
+					"name": "Primary"
+				},
+				{
+					"slug": "secondary",
+					"color": "#292929",
+					"name": "Secondary"
+				},
+				{
+					"slug": "tertiary",
+					"color": "#C77B8B",
+					"name": "Tertiary"
+				},
+				{
+					"slug": "quaternary",
+					"color": "#FFF",
+					"name": "Quaternary"
+				}
+			]
+		}
+	},
+	"styles": {
+		"blocks": {
+			"core/button": {
+				"color": {
+					"text": "var(--wp--preset--color--quaternary)",
+					"background": "var(--wp--preset--color--foreground)"
+				}
+			}
+		}
+	}
+}

@@ -1,53 +1,41 @@
 {
-    "title": "Simone",
+	"title": "Mono",
 	"$schema": "https://schemas.wp.org/trunk/theme.json",
-    "version": 2,
-    "settings": {
-        "color": {
+	"version": 2,
+	"settings": {
+		"color": {
 			"palette": [
 				{
 					"slug": "foreground",
-					"color": "#E83E22",
+					"color": "#161616",
 					"name": "Foreground"
 				},
 				{
 					"slug": "background",
-					"color": "#F7CECE",
+					"color": "#F5F5F0",
 					"name": "Background"
 				},
 				{
 					"slug": "primary",
-					"color": "#E83E22",
+					"color": "#B83A0B",
 					"name": "Primary"
 				},
 				{
 					"slug": "secondary",
-					"color": "#E83E22",
+					"color": "#575757",
 					"name": "Secondary"
 				},
 				{
 					"slug": "tertiary",
-					"color": "#E83E22",
+					"color": "#8C8C85",
 					"name": "Tertiary"
 				},
 				{
 					"slug": "quaternary",
-					"color": "#FFF",
+					"color": "#E9E9E2",
 					"name": "Quaternary"
 				}
 			]
-		}
-    },
-	"styles": {
-		"blocks": {
-			"core/button": {
-				"color": {
-					"text": "var(--wp--preset--color--quaternary)"
-				},
-				"typography": {
-					"textTransform": "uppercase"
-				}
-			}
 		}
 	}
 }

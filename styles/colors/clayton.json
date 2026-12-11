@@ -1,5 +1,5 @@
 {
-	"title": "Ingrid",
+	"title": "Clayton",
 	"$schema": "https://schemas.wp.org/trunk/theme.json",
 	"version": 2,
 	"settings": {
@@ -7,40 +7,35 @@
 			"palette": [
 				{
 					"slug": "foreground",
-					"color": "#000000",
+					"color": "#202021",
 					"name": "Foreground"
 				},
 				{
 					"slug": "background",
-					"color": "#FFFFFF",
+					"color": "#FFF",
 					"name": "Background"
 				},
 				{
 					"slug": "primary",
-					"color": "#0041C2",
+					"color": "#105AFE",
 					"name": "Primary"
 				},
 				{
 					"slug": "secondary",
-					"color": "#474747",
+					"color": "#635F5A",
 					"name": "Secondary"
 				},
 				{
 					"slug": "tertiary",
-					"color": "#767676",
+					"color": "#E2E2E2",
 					"name": "Tertiary"
 				},
 				{
 					"slug": "quaternary",
-					"color": "#F2F2F2",
+					"color": "#F3F2F2",
 					"name": "Quaternary"
 				}
 			]
-		}
-	},
-	"styles": {
-		"typography": {
-			"fontWeight": "400"
 		}
 	}
 }

@@ -1,13 +1,13 @@
 {
-    "title": "Léon",
+	"title": "Cliff",
 	"$schema": "https://schemas.wp.org/trunk/theme.json",
-    "version": 2,
-    "settings": {
-        "color": {
+	"version": 2,
+	"settings": {
+		"color": {
 			"palette": [
 				{
 					"slug": "foreground",
-					"color": "#0C314B",
+					"color": "#000",
 					"name": "Foreground"
 				},
 				{
@@ -17,25 +17,30 @@
 				},
 				{
 					"slug": "primary",
-					"color": "#0C314B",
+					"color": "#000",
 					"name": "Primary"
 				},
 				{
 					"slug": "secondary",
-					"color": "#0C314B",
+					"color": "#000",
 					"name": "Secondary"
 				},
 				{
 					"slug": "tertiary",
-					"color": "#CED6DB",
+					"color": "#000",
 					"name": "Tertiary"
 				},
 				{
 					"slug": "quaternary",
-					"color": "#E7EAED",
+					"color": "#FFF",
 					"name": "Quaternary"
 				}
 			]
 		}
-    }
+	},
+	"styles": {
+		"color": {
+			"gradient": "linear-gradient(62deg, #8EC5FC 0%, #E0C3FC 100%)"
+		}
+	}
 }

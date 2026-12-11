@@ -1,53 +1,8 @@
 {
-	"title": "Forest",
+	"title": "Mono",
 	"$schema": "https://schemas.wp.org/trunk/theme.json",
 	"version": 2,
 	"settings": {
-		"color": {
-			"palette": [
-				{
-					"slug": "foreground",
-					"color": "#EEF3EC",
-					"name": "Foreground"
-				},
-				{
-					"slug": "background",
-					"color": "#1D3326",
-					"name": "Background"
-				},
-				{
-					"slug": "primary",
-					"color": "#F2C14E",
-					"name": "Primary"
-				},
-				{
-					"slug": "secondary",
-					"color": "#B5C4B9",
-					"name": "Secondary"
-				},
-				{
-					"slug": "tertiary",
-					"color": "#6E8A77",
-					"name": "Tertiary"
-				},
-				{
-					"slug": "quaternary",
-					"color": "#274433",
-					"name": "Quaternary"
-				}
-			]
-		},
-		"custom": {
-			"color": {
-				"pagination-arrow": "var(--wp--preset--color--background)"
-			},
-			"typography": {
-				"letter-spacing": {
-					"heading": "0",
-					"gigantic": "-0.01em"
-				}
-			}
-		},
 		"typography": {
 			"fontFamilies": [
 				{
@@ -91,68 +46,73 @@
 					"name": "System Monospace"
 				},
 				{
-					"fontFamily": "Literata, Georgia, serif",
-					"slug": "literata",
-					"name": "Literata",
+					"fontFamily": "\"Geist Mono\", ui-monospace, Menlo, Consolas, monospace",
+					"slug": "geist-mono",
+					"name": "Geist Mono",
 					"fontFace": [
 						{
-							"fontFamily": "Literata",
-							"fontWeight": "200 900",
+							"fontFamily": "Geist Mono",
+							"fontWeight": "100 900",
 							"fontStyle": "normal",
 							"fontStretch": "normal",
 							"src": [
-								"file:./assets/fonts/Literata-VariableFont.woff2"
-							]
-						},
-						{
-							"fontFamily": "Literata",
-							"fontWeight": "200 900",
-							"fontStyle": "italic",
-							"fontStretch": "normal",
-							"src": [
-								"file:./assets/fonts/Literata-Italic-VariableFont.woff2"
+								"file:./assets/fonts/GeistMono-VariableFont.woff2"
 							]
 						}
 					]
 				}
 			]
+		},
+		"custom": {
+			"typography": {
+				"letter-spacing": {
+					"heading": "0",
+					"gigantic": "-0.01em"
+				}
+			}
 		}
 	},
 	"styles": {
 		"elements": {
 			"h1": {
 				"typography": {
-					"fontFamily": "var(--wp--preset--font-family--literata)",
+					"fontFamily": "var(--wp--preset--font-family--geist-mono)",
 					"fontWeight": "500"
 				}
 			},
 			"h2": {
 				"typography": {
-					"fontFamily": "var(--wp--preset--font-family--literata)",
+					"fontFamily": "var(--wp--preset--font-family--geist-mono)",
 					"fontWeight": "500"
 				}
 			},
 			"h3": {
 				"typography": {
-					"fontFamily": "var(--wp--preset--font-family--literata)",
+					"fontFamily": "var(--wp--preset--font-family--geist-mono)",
 					"fontWeight": "500"
 				}
 			},
 			"h4": {
 				"typography": {
-					"fontFamily": "var(--wp--preset--font-family--literata)",
+					"fontFamily": "var(--wp--preset--font-family--geist-mono)",
 					"fontWeight": "500"
 				}
 			},
 			"h5": {
 				"typography": {
-					"fontFamily": "var(--wp--preset--font-family--literata)",
+					"fontFamily": "var(--wp--preset--font-family--geist-mono)",
 					"fontWeight": "500"
 				}
 			},
 			"h6": {
 				"typography": {
-					"fontFamily": "var(--wp--preset--font-family--literata)",
+					"fontFamily": "var(--wp--preset--font-family--geist-mono)",
+					"fontWeight": "500"
+				}
+			},
+			"button": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--geist-mono)",
 					"fontWeight": "500"
 				}
 			}
@@ -160,8 +120,13 @@
 		"blocks": {
 			"core/site-title": {
 				"typography": {
-					"fontFamily": "var(--wp--preset--font-family--literata)",
+					"fontFamily": "var(--wp--preset--font-family--geist-mono)",
 					"fontWeight": "500"
+				}
+			},
+			"core/post-date": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--geist-mono)"
 				}
 			}
 		}

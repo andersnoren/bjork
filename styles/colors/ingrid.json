@@ -1,0 +1,41 @@
+{
+	"title": "Ingrid",
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 2,
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "foreground",
+					"color": "#000000",
+					"name": "Foreground"
+				},
+				{
+					"slug": "background",
+					"color": "#FFFFFF",
+					"name": "Background"
+				},
+				{
+					"slug": "primary",
+					"color": "#0041C2",
+					"name": "Primary"
+				},
+				{
+					"slug": "secondary",
+					"color": "#474747",
+					"name": "Secondary"
+				},
+				{
+					"slug": "tertiary",
+					"color": "#767676",
+					"name": "Tertiary"
+				},
+				{
+					"slug": "quaternary",
+					"color": "#F2F2F2",
+					"name": "Quaternary"
+				}
+			]
+		}
+	}
+}

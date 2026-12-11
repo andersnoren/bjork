@@ -1,0 +1,41 @@
+{
+	"title": "Helena",
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 2,
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "foreground",
+					"color": "#202021",
+					"name": "Foreground"
+				},
+				{
+					"slug": "background",
+					"color": "#D8CAB4",
+					"name": "Background"
+				},
+				{
+					"slug": "primary",
+					"color": "#D03D35",
+					"name": "Primary"
+				},
+				{
+					"slug": "secondary",
+					"color": "#635F5A",
+					"name": "Secondary"
+				},
+				{
+					"slug": "tertiary",
+					"color": "#BDB19E",
+					"name": "Tertiary"
+				},
+				{
+					"slug": "quaternary",
+					"color": "#E1D7C8",
+					"name": "Quaternary"
+				}
+			]
+		}
+	}
+}
