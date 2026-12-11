@@ -74,15 +74,17 @@ Version 1.1.0 (2026-12-11)
 - Added six new color palettes (Paper, Night, Ingrid, Mono, Lilac and Forest) and three new font pairings (Paper, Mono and Forest), with Newsreader, Literata and Geist Mono included.
 - Improved text contrast in the Simone, Helena and Burton palettes. All color palettes now meet WCAG AA contrast for text. Helena also has a lighter background, and Burton has dark pagination arrows.
 - Cliff and Simone are now color palettes only, and Clayton is a font pairing only, since those settings were too close to the default to stand on their own.
-- The mobile menu now uses the new navigation overlay, with the same page menu and social icons as the desktop sidebar. Both come from shared Menu and Social Icons template parts, so a change to one shows up in both. Headers, sidebars and menus that have already been modified in the Site Editor are not changed.
-- Child pages are now always shown in the sidebar menu.
-- Added a main landmark to single posts, pages and the No Title template, so the skip link works there.
-- Made the text in templates and patterns translatable. The front page content now comes from a hidden pattern, so its text can be translated too.
 - The site title is now only an H1 on a front page that lists the latest posts, and a paragraph everywhere else, so each page has one H1. A heading level chosen in the block settings is kept.
-- The hero on the front page and in the wide hero patterns now has one H1 instead of two, with no visual change.
+- Changes to templates and template parts, on sites where they haven't been modified in the Site Editor:
+	- The mobile menu now uses the new navigation overlay, with the same page menu and social icons as the desktop sidebar. Both come from shared Menu and Social Icons template parts, so a change to one shows up in both.
+	- Child pages are now always shown in the sidebar menu.
+	- Added a main landmark to single posts, pages and the No Title template, so the skip link works there.
+	- Made the text in templates translatable. The front page content now comes from a hidden pattern, so its text can be translated too.
+	- The hero on the front page now has one H1 instead of two, with no visual change.
+	- The copyright year in the footer now updates automatically, through a block binding.
+- Updated the block patterns to current block markup, with translatable text, new testimonials, real copy instead of placeholder text, X instead of Twitter, and descriptions.
+- The wide hero patterns now have one H1 instead of two, with no visual change.
 - Removed a repeated ID from the featured items pattern.
-- The copyright year in the footer now updates automatically, through a block binding.
-- Updated the block patterns to current block markup, with new testimonials, real copy instead of placeholder text, X instead of Twitter, and descriptions.
 - Fixed the full height hero pattern being hidden by the wide version, which used the same slug.
 - Trimmed the Literata and Geist Mono font files, and recompressed an illustration.
 - Updated the license header and the stylesheet version.
