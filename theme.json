@@ -838,6 +838,21 @@
 			"area": "footer"
 		},
 		{
+			"title": "Menu",
+			"name": "menu",
+			"area": "uncategorized"
+		},
+		{
+			"title": "Social Icons",
+			"name": "social",
+			"area": "uncategorized"
+		},
+		{
+			"title": "Navigation Overlay",
+			"name": "navigation-overlay",
+			"area": "navigation-overlay"
+		},
+		{
 			"title": "Loop",
 			"name": "loop",
 			"area": "uncategorized"
