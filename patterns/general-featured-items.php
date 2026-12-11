@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Featured items with a image, heading, paragraph and button.
+ * Title: Featured items with an image, heading, paragraph and button.
  * Slug: bjork/general-featured-items
  * Categories: bjork-general
  */
