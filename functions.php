@@ -81,3 +81,24 @@ if ( ! function_exists( 'bjork_register_block_styles' ) ) :
 	}
 	add_action( 'init', 'bjork_register_block_styles' );
 endif;
+
+
+/*	-----------------------------------------------------------------------------------------------
+	BLOCK BINDINGS
+	Register theme specific block binding sources.
+--------------------------------------------------------------------------------------------------- */
+
+function bjork_register_block_bindings() {
+
+	// Copyright year: "© 2026" in the footer, updated every year.
+	register_block_bindings_source( 'bjork/copyright-year', array(
+		'label'              => esc_html__( 'Copyright year', 'bjork' ),
+		'get_value_callback' => 'bjork_copyright_year_binding',
+	) );
+
+}
+add_action( 'init', 'bjork_register_block_bindings' );
+
+function bjork_copyright_year_binding() {
+	return '© ' . wp_date( 'Y' );
+}
