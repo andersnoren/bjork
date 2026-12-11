@@ -98,3 +98,38 @@ add_action( 'init', 'bjork_register_block_bindings' );
 function bjork_copyright_year_binding() {
 	return '© ' . wp_date( 'Y' );
 }
+
+
+/*	-----------------------------------------------------------------------------------------------
+	SITE TITLE HEADING LEVEL
+	The site title is an H1 by default. Keep it as the H1 only on a front page that lists the latest
+	posts, where there is no other H1, and render it as a paragraph everywhere else. A level chosen in
+	the block settings is left alone.
+--------------------------------------------------------------------------------------------------- */
+
+function bjork_site_title_level( $block_content, $block ) {
+
+	// A level was chosen in the block settings.
+	if ( isset( $block['attrs']['level'] ) ) return $block_content;
+
+	if ( bjork_is_latest_posts_front_page() ) return $block_content;
+
+	return preg_replace( array( '/^(\s*)<h1\b/', '/<\/h1>(\s*)$/' ), array( '$1<p', '</p>$1' ), $block_content );
+
+}
+add_filter( 'render_block_core/site-title', 'bjork_site_title_level', 10, 2 );
+
+// Whether this is the front page, showing the latest posts with the Blog Home or Index template.
+// The Front Page template takes over the front page even when it is set to show the latest posts,
+// and its content has an H1 of its own.
+function bjork_is_latest_posts_front_page() {
+
+	global $_wp_current_template_id;
+
+	if ( ! is_front_page() || ! is_home() ) return false;
+
+	$template_slug = $_wp_current_template_id ? substr( strrchr( $_wp_current_template_id, '/' ), 1 ) : '';
+
+	return in_array( $template_slug, array( 'home', 'index' ), true );
+
+}
