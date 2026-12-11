@@ -13,7 +13,7 @@ A minimal block theme for blogs and personal websites.
 
 == Description ==
 
-Björk is a minimal theme for blogs and personal websites. It features a sticky sidebar menu on desktop for quick and easy navigation, and the clean design puts your content front and center. Björk comes with 13 color palettes and nine font pairings that you can mix and match, and over 15 different block patterns that you can use to quickly build unique page layouts. Demo: https://bjork.andersnoren.se
+Björk is a minimal theme for blogs and personal websites. It features a sticky sidebar menu on desktop for quick and easy navigation, and the clean design puts your content front and center. Björk comes with 13 color palettes and eight font pairings that you can mix and match, and over 15 different block patterns that you can use to quickly build unique page layouts. Demo: https://bjork.andersnoren.se
 
 
 == Installation ==
