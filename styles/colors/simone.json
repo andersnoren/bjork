@@ -7,7 +7,7 @@
 			"palette": [
 				{
 					"slug": "foreground",
-					"color": "#E83E22",
+					"color": "#B02912",
 					"name": "Foreground"
 				},
 				{
@@ -17,17 +17,17 @@
 				},
 				{
 					"slug": "primary",
-					"color": "#E83E22",
+					"color": "#B02912",
 					"name": "Primary"
 				},
 				{
 					"slug": "secondary",
-					"color": "#E83E22",
+					"color": "#B02912",
 					"name": "Secondary"
 				},
 				{
 					"slug": "tertiary",
-					"color": "#E83E22",
+					"color": "#B02912",
 					"name": "Tertiary"
 				},
 				{

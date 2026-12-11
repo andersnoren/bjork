@@ -12,12 +12,12 @@
 				},
 				{
 					"slug": "background",
-					"color": "#D8CAB4",
+					"color": "#E4DBCB",
 					"name": "Background"
 				},
 				{
 					"slug": "primary",
-					"color": "#D03D35",
+					"color": "#B13029",
 					"name": "Primary"
 				},
 				{
@@ -27,12 +27,12 @@
 				},
 				{
 					"slug": "tertiary",
-					"color": "#BDB19E",
+					"color": "#CBC2B3",
 					"name": "Tertiary"
 				},
 				{
 					"slug": "quaternary",
-					"color": "#E1D7C8",
+					"color": "#EEE8DF",
 					"name": "Quaternary"
 				}
 			]
