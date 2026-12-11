@@ -36,6 +36,11 @@
 					"name": "Quaternary"
 				}
 			]
+		},
+		"custom": {
+			"color": {
+				"pagination-arrow": "var(--wp--preset--color--background)"
+			}
 		}
 	}
 }

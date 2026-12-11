@@ -72,9 +72,9 @@ Version 1.1.0 (2026-12-11)
 - Björk now requires WordPress 7.0 and PHP 7.4, and is tested with WordPress 7.2.
 - Split the style variations into 12 color palettes and six font pairings that can be mixed and matched in the Site Editor. Sites that have already chosen a style keep it.
 - Added six new color palettes (Paper, Night, Ingrid, Mono, Lilac and Forest) and three new font pairings (Paper, Mono and Forest), with Newsreader, Literata and Geist Mono included.
-- Improved text contrast in the Simone, Helena and Burton palettes. Helena also has a lighter background.
+- Improved text contrast in the Simone, Helena and Burton palettes. All color palettes now meet WCAG AA contrast for text. Helena also has a lighter background, and Burton has dark pagination arrows.
 - Cliff and Simone are now color palettes only, and Clayton is a font pairing only, since those settings were too close to the default to stand on their own.
-- The mobile menu now uses the new navigation overlay, with the same page menu and social icons as the desktop sidebar. Both come from shared Menu and Social Icons template parts, so a change to one shows up in both.
+- The mobile menu now uses the new navigation overlay, with the same page menu and social icons as the desktop sidebar. Both come from shared Menu and Social Icons template parts, so a change to one shows up in both. Headers, sidebars and menus that have already been modified in the Site Editor are not changed.
 - Child pages are now always shown in the sidebar menu.
 - Added a main landmark to single posts, pages and the No Title template, so the skip link works there.
 - Made the text in templates and patterns translatable. The front page content now comes from a hidden pattern, so its text can be translated too.
