@@ -22,20 +22,18 @@
 		<div class="wp-block-group has-quaternary-background-color has-background"
 			style="margin-top:0px;margin-bottom:0px">
 			<!-- wp:heading {"textAlign":"left","level":6,"style":{"typography":{"lineHeight":"1"}}} -->
-			<h6 class="has-text-align-left" id="my-story" style="line-height:1">My Story</h6>
+			<h6 class="has-text-align-left" id="my-story" style="line-height:1"><?php echo esc_html_x( 'My Story', 'Featured item heading', 'bjork' ); ?></h6>
 			<!-- /wp:heading -->
 
 			<!-- wp:paragraph {"align":"left","fontSize":"small"} -->
-			<p class="has-text-align-left has-small-font-size">Learn how I became an artist, and how I developed this
-				particular style.</p>
+			<p class="has-text-align-left has-small-font-size"><?php echo esc_html_x( 'Learn how I became an artist, and how I developed this particular style.', 'Featured item text', 'bjork' ); ?></p>
 			<!-- /wp:paragraph -->
 
 			<!-- wp:buttons -->
 			<div class="wp-block-buttons">
 				<!-- wp:button {"backgroundColor":"foreground","fontSize":"tiny"} -->
 				<div class="wp-block-button has-custom-font-size has-tiny-font-size"><a
-						class="wp-block-button__link has-foreground-background-color has-background" href="#">Read
-						More</a></div>
+						class="wp-block-button__link has-foreground-background-color has-background" href="#"><?php echo esc_html_x( 'Read More', 'Featured item button', 'bjork' ); ?></a></div>
 				<!-- /wp:button -->
 			</div>
 			<!-- /wp:buttons -->
@@ -58,20 +56,18 @@
 		<div class="wp-block-group has-quaternary-background-color has-background"
 			style="margin-top:0px;margin-bottom:0px">
 			<!-- wp:heading {"textAlign":"left","level":6,"style":{"typography":{"lineHeight":"1"}}} -->
-			<h6 class="has-text-align-left" id="my-story" style="line-height:1">Reach Out</h6>
+			<h6 class="has-text-align-left" id="my-story" style="line-height:1"><?php echo esc_html_x( 'Reach Out', 'Featured item heading', 'bjork' ); ?></h6>
 			<!-- /wp:heading -->
 
 			<!-- wp:paragraph {"align":"left","fontSize":"small"} -->
-			<p class="has-text-align-left has-small-font-size">Want to show my art in your gallery? Send me an email and
-				we'll chat.</p>
+			<p class="has-text-align-left has-small-font-size"><?php echo esc_html_x( 'Want to show my art in your gallery? Send me an email and we’ll chat.', 'Featured item text', 'bjork' ); ?></p>
 			<!-- /wp:paragraph -->
 
 			<!-- wp:buttons -->
 			<div class="wp-block-buttons">
 				<!-- wp:button {"backgroundColor":"foreground","fontSize":"tiny"} -->
 				<div class="wp-block-button has-custom-font-size has-tiny-font-size"><a
-						class="wp-block-button__link has-foreground-background-color has-background" href="#">Contact
-						Me</a></div>
+						class="wp-block-button__link has-foreground-background-color has-background" href="#"><?php echo esc_html_x( 'Contact Me', 'Featured item button', 'bjork' ); ?></a></div>
 				<!-- /wp:button -->
 			</div>
 			<!-- /wp:buttons -->
@@ -94,20 +90,18 @@
 		<div class="wp-block-group has-quaternary-background-color has-background"
 			style="margin-top:0px;margin-bottom:0px">
 			<!-- wp:heading {"textAlign":"left","level":6,"style":{"typography":{"lineHeight":"1"}}} -->
-			<h6 class="has-text-align-left" id="my-story" style="line-height:1">Get Social</h6>
+			<h6 class="has-text-align-left" id="my-story" style="line-height:1"><?php echo esc_html_x( 'Get Social', 'Featured item heading', 'bjork' ); ?></h6>
 			<!-- /wp:heading -->
 
 			<!-- wp:paragraph {"align":"left","fontSize":"small"} -->
-			<p class="has-text-align-left has-small-font-size">Love my work? Follow me online to see new paintings
-				first.</p>
+			<p class="has-text-align-left has-small-font-size"><?php echo esc_html_x( 'Love my work? Follow me online to see new paintings first.', 'Featured item text', 'bjork' ); ?></p>
 			<!-- /wp:paragraph -->
 
 			<!-- wp:buttons -->
 			<div class="wp-block-buttons">
 				<!-- wp:button {"backgroundColor":"foreground","fontSize":"tiny"} -->
 				<div class="wp-block-button has-custom-font-size has-tiny-font-size"><a
-						class="wp-block-button__link has-foreground-background-color has-background" href="#">Follow
-						Me</a></div>
+						class="wp-block-button__link has-foreground-background-color has-background" href="#"><?php echo esc_html_x( 'Follow Me', 'Featured item button', 'bjork' ); ?></a></div>
 				<!-- /wp:button -->
 			</div>
 			<!-- /wp:buttons -->
