@@ -67,6 +67,23 @@ Open an issue in the Björk GitHub repository: https://github.com/andersnoren/bj
 
 == Changelog ==
 
+Version 1.1.0 (2026-12-11)
+-------------------------
+- Björk now requires WordPress 7.0 and PHP 7.4, and is tested with WordPress 7.2.
+- Split the style variations into 13 color palettes and eight font pairings that can be mixed and matched in the Site Editor. Sites that have already chosen a style keep it.
+- Added six new color palettes (Paper, Night, Ingrid, Mono, Lilac and Forest) and four new font pairings (Paper, Mono, Forest and Ingrid), with Newsreader, Literata and Geist Mono included.
+- Improved text contrast in the Simone, Helena and Burton palettes. Helena also has a lighter background.
+- Cliff is now a color palette only, without its button and font weight changes.
+- The mobile menu now uses the new navigation overlay, with the same page menu and social icons as the desktop sidebar. Both come from shared Menu and Social Icons template parts, so a change to one shows up in both.
+- Child pages are now always shown in the sidebar menu.
+- Added a main landmark to single posts, pages and the No Title template, so the skip link works there.
+- Made the text in templates and patterns translatable.
+- The copyright year in the footer now updates automatically, through a block binding.
+- Updated the block patterns to current block markup, with new testimonials, real copy instead of placeholder text, X instead of Twitter, and descriptions.
+- Fixed the full height hero pattern being hidden by the wide version, which used the same slug.
+- Trimmed the Literata and Geist Mono font files, and recompressed an illustration.
+- Updated the license header and the stylesheet version.
+
 Version 1.0.0 (2026-11-03)
 -------------------------
 - Björk is now version 1.0.0, reflecting its status as a stable theme. No breaking changes.
@@ -157,6 +174,9 @@ Version 0.1 (2022-09-02)
 
 
 == Upgrade Notice ==
+
+= 1.1.0 =
+Requires WordPress 7.0. Separate color palettes and font pairings, six new palettes, a new mobile menu and translatable templates. Sites keep their chosen style.
 
 = 1.0.0 =
 Tested with WordPress 7.1, with an updated comments template.
