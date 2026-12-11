@@ -5,7 +5,7 @@
 [![Rating](https://img.shields.io/wordpress/theme/rating/bjork)](https://wordpress.org/support/theme/bjork/reviews/)
 [![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](https://www.gnu.org/licenses/gpl-2.0.html)
 [![WordPress 7.0+](https://img.shields.io/badge/WordPress-7.0%2B-3858e9?logo=wordpress&logoColor=white)](https://wordpress.org/download/)
-[![PHP 5.6+](https://img.shields.io/badge/PHP-5.6%2B-777bb4?logo=php&logoColor=white)](https://www.php.net/)
+[![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777bb4?logo=php&logoColor=white)](https://www.php.net/)
 [![Demo](https://img.shields.io/badge/demo-bjork.andersnoren.se-1f1f1f)](https://bjork.andersnoren.se)
 [![Try it in Playground](https://img.shields.io/badge/try%20it%20in-Playground-3858e9?logo=wordpress&logoColor=white)](https://playground.wordpress.net/?theme=bjork)
 
@@ -29,7 +29,7 @@ Do you want to support the continued development of Björk? You can send me a Pa
 
 ## Requirements
 - WordPress 7.0+
-- PHP 5.6+
+- PHP 7.4+
 - License: [GPLv2](https://www.gnu.org/licenses/gpl-2.0.html) or later
 
 ## Resources

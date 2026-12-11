@@ -27,8 +27,6 @@ add_action( 'wp_enqueue_scripts', 'bjork_styles' );
 
 function bjork_register_block_patterns() {
 
-	if ( ! function_exists( 'register_block_pattern_category' ) ) return;
-
 	// The block pattern categories included in Björk.
 	$bjork_block_pattern_categories = apply_filters( 'bjork_block_pattern_categories', array(
 		'bjork-blog'  => array(
@@ -63,8 +61,6 @@ add_action( 'init', 'bjork_register_block_patterns' );
 
 if ( ! function_exists( 'bjork_register_block_styles' ) ) :
 	function bjork_register_block_styles() {
-
-		if ( ! function_exists( 'register_block_style' ) ) return;
 
 		// Separator: Angled Separator
 		register_block_style( 'core/separator', array(
