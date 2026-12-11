@@ -22,7 +22,7 @@
 		<div class="wp-block-group has-quaternary-background-color has-background"
 			style="margin-top:0px;margin-bottom:0px">
 			<!-- wp:heading {"textAlign":"left","level":6,"style":{"typography":{"lineHeight":"1"}}} -->
-			<h6 class="has-text-align-left" id="my-story" style="line-height:1"><?php echo esc_html_x( 'My Story', 'Featured item heading', 'bjork' ); ?></h6>
+			<h6 class="has-text-align-left" style="line-height:1"><?php echo esc_html_x( 'My Story', 'Featured item heading', 'bjork' ); ?></h6>
 			<!-- /wp:heading -->
 
 			<!-- wp:paragraph {"align":"left","fontSize":"small"} -->
@@ -56,7 +56,7 @@
 		<div class="wp-block-group has-quaternary-background-color has-background"
 			style="margin-top:0px;margin-bottom:0px">
 			<!-- wp:heading {"textAlign":"left","level":6,"style":{"typography":{"lineHeight":"1"}}} -->
-			<h6 class="has-text-align-left" id="my-story" style="line-height:1"><?php echo esc_html_x( 'Reach Out', 'Featured item heading', 'bjork' ); ?></h6>
+			<h6 class="has-text-align-left" style="line-height:1"><?php echo esc_html_x( 'Reach Out', 'Featured item heading', 'bjork' ); ?></h6>
 			<!-- /wp:heading -->
 
 			<!-- wp:paragraph {"align":"left","fontSize":"small"} -->
@@ -90,7 +90,7 @@
 		<div class="wp-block-group has-quaternary-background-color has-background"
 			style="margin-top:0px;margin-bottom:0px">
 			<!-- wp:heading {"textAlign":"left","level":6,"style":{"typography":{"lineHeight":"1"}}} -->
-			<h6 class="has-text-align-left" id="my-story" style="line-height:1"><?php echo esc_html_x( 'Get Social', 'Featured item heading', 'bjork' ); ?></h6>
+			<h6 class="has-text-align-left" style="line-height:1"><?php echo esc_html_x( 'Get Social', 'Featured item heading', 'bjork' ); ?></h6>
 			<!-- /wp:heading -->
 
 			<!-- wp:paragraph {"align":"left","fontSize":"small"} -->
