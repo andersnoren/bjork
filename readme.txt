@@ -13,7 +13,7 @@ A minimal block theme for blogs and personal websites.
 
 == Description ==
 
-Björk is a minimal theme for blogs and personal websites. It features a sticky sidebar menu on desktop for quick and easy navigation, and the clean design puts your content front and center. Björk comes with 13 color palettes and six font pairings that you can mix and match, and over 15 different block patterns that you can use to quickly build unique page layouts. Demo: https://bjork.andersnoren.se
+Björk is a minimal theme for blogs and personal websites. It features a sticky sidebar menu on desktop for quick and easy navigation, and the clean design puts your content front and center. Björk comes with 12 color palettes and six font pairings that you can mix and match, and over 15 different block patterns that you can use to quickly build unique page layouts. Demo: https://bjork.andersnoren.se
 
 
 == Installation ==
@@ -70,10 +70,10 @@ Open an issue in the Björk GitHub repository: https://github.com/andersnoren/bj
 Version 1.1.0 (2026-12-11)
 -------------------------
 - Björk now requires WordPress 7.0 and PHP 7.4, and is tested with WordPress 7.2.
-- Split the style variations into 13 color palettes and six font pairings that can be mixed and matched in the Site Editor. Sites that have already chosen a style keep it.
+- Split the style variations into 12 color palettes and six font pairings that can be mixed and matched in the Site Editor. Sites that have already chosen a style keep it.
 - Added six new color palettes (Paper, Night, Ingrid, Mono, Lilac and Forest) and three new font pairings (Paper, Mono and Forest), with Newsreader, Literata and Geist Mono included.
 - Improved text contrast in the Simone, Helena and Burton palettes. Helena also has a lighter background.
-- Cliff and Simone are now color palettes only. Their font settings were too close to the default to be font pairings of their own.
+- Cliff and Simone are now color palettes only, and Clayton is a font pairing only, since those settings were too close to the default to stand on their own.
 - The mobile menu now uses the new navigation overlay, with the same page menu and social icons as the desktop sidebar. Both come from shared Menu and Social Icons template parts, so a change to one shows up in both.
 - Child pages are now always shown in the sidebar menu.
 - Added a main landmark to single posts, pages and the No Title template, so the skip link works there.
