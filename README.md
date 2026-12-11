@@ -9,7 +9,7 @@
 [![Demo](https://img.shields.io/badge/demo-bjork.andersnoren.se-1f1f1f)](https://bjork.andersnoren.se)
 [![Try it in Playground](https://img.shields.io/badge/try%20it%20in-Playground-3858e9?logo=wordpress&logoColor=white)](https://playground.wordpress.net/?theme=bjork)
 
-Björk is a minimal theme for blogs and personal websites. It features a sticky sidebar menu on desktop for quick and easy navigation, and the clean design puts your content front and center. Björk comes with 13 color palettes and eight font pairings that you can mix and match, and over 15 different block patterns that you can use to quickly build unique page layouts.
+Björk is a minimal theme for blogs and personal websites. It features a sticky sidebar menu on desktop for quick and easy navigation, and the clean design puts your content front and center. Björk comes with 13 color palettes and seven font pairings that you can mix and match, and over 15 different block patterns that you can use to quickly build unique page layouts.
 
 ![Björk](https://github.com/andersnoren/bjork/blob/main/screenshot.png)
 
