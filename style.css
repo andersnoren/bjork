@@ -141,17 +141,8 @@ p.has-background {
 }
 
 :root:not(.editor-styles-wrapper) .site-sidebar {
-	max-height: calc( 100vh - ( var( --wp--custom--spacing--outer ) * 2 ) );
-	overflow-y: auto;
-	/* Room for focus outlines, which overflow would clip. */
-	margin-inline: -4px;
-	padding-inline: 4px;
 	position: sticky;
 		top: var( --wp--custom--spacing--outer );
-}
-
-:root:not(.editor-styles-wrapper) .admin-bar .site-sidebar {
-	max-height: calc( 100vh - ( var( --wp--custom--spacing--outer ) * 2 ) - var( --wp-admin--admin-bar--height ) );
 }
 
 @media ( max-width: 781px ) {
