@@ -78,7 +78,8 @@ p.has-background {
 /* Alignment Styles */
 
 @media ( max-width: 780px ) {
-	.wp-site-blocks > .has-global-padding > .wp-block-columns > .wp-block-column > .wp-block-post-content.has-global-padding > .alignfull {
+	.wp-site-blocks > .has-global-padding > .wp-block-columns > .wp-block-column > .wp-block-post-content.has-global-padding > .alignfull,
+	.wp-site-blocks > .has-global-padding > .wp-block-columns > .wp-block-column > main > .wp-block-post-content.has-global-padding > .alignfull {
 		margin-left: calc(-1 * var(--wp--style--root--padding-left)) !important;
 		margin-right: calc(-1 * var(--wp--style--root--padding-left)) !important;
 		width: unset;
