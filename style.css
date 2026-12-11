@@ -141,8 +141,17 @@ p.has-background {
 }
 
 :root:not(.editor-styles-wrapper) .site-sidebar {
+	max-height: calc( 100vh - ( var( --wp--custom--spacing--outer ) * 2 ) );
+	overflow-y: auto;
+	/* Room for focus outlines, which overflow would clip. */
+	margin-inline: -4px;
+	padding-inline: 4px;
 	position: sticky;
 		top: var( --wp--custom--spacing--outer );
+}
+
+:root:not(.editor-styles-wrapper) .admin-bar .site-sidebar {
+	max-height: calc( 100vh - ( var( --wp--custom--spacing--outer ) * 2 ) - var( --wp-admin--admin-bar--height ) );
 }
 
 @media ( max-width: 781px ) {
@@ -215,6 +224,16 @@ p.has-background {
 }
 
 /* Block: Navigation ------------------------- */
+
+/* Child pages in the Menu template part: the same spacing as the top level. */
+.wp-block-navigation.bjork-menu .has-child.open-always,
+.wp-block-navigation.bjork-menu .has-child.open-always .wp-block-navigation__submenu-container {
+	gap: inherit;
+}
+
+.wp-block-navigation.bjork-menu .has-child.open-always .wp-block-navigation__submenu-container {
+	padding: 0 0 0 1em;
+}
 
 .wp-block-navigation__responsive-container-close svg { transform: scale( 1.25 ); }
 .wp-block-navigation__responsive-container-open svg { transform: scale( 1.5, 1.25 ); }
