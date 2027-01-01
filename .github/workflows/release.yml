@@ -1,0 +1,15 @@
+# Creates a GitHub release when a version tag, like v1.0.2, is pushed.
+# The steps are in https://github.com/andersnoren/theme-workflows.
+
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  release:
+    permissions:
+      contents: write
+    uses: andersnoren/theme-workflows/.github/workflows/release.yml@main

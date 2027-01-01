@@ -1,4 +1,6 @@
 # Left out of the release zip (git archive).
 .gitattributes export-ignore
+.github export-ignore
 .gitignore export-ignore
 README.md export-ignore
+blueprints export-ignore
